@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e3a32dbc-9c7b-40b1-9adb-90ef7c2b74e6" name="Changes" comment="硅谷小智的后端操作的提交，以及langchain4j的学习测试">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="mybatis" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="userSettingsFile" value="D:\environment\apache-maven-3.6.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="vmOptionsForImporter" value="-Xmx768m" />
+        <option name="workspaceImportForciblyTurnedOn" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="36EkfX2c0EUnVkTOu5TyT4P59BZ" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.SeparateChatAssistantConfig.executor&quot;: &quot;Run&quot;,
+    &quot;Application.testReadDocument.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #10.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #11.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AppointmentServiceTest.testGetOne.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AppointmentServiceTest.testRemoveById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AppointmentServiceTest.testSave.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EmbeddingTest.testEmbedding.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.EmbeddingTest.testEmbeddingSearch.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.EmbeddingTest.testSaveEmbedding.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.EmbeddingTest.uploadFileToPineCone.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.LLMTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.test1.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testAiService.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testChatMemory.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testChatMemoryConfig.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testDashScopeWanx.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testDemoLLM.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testDurable.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.LLMTest.testFunctionCalling.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testLangChainBySpring.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testNoMemory.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testOllama.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testQwquestion.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testSepChatMemory.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testSpringBoot.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testSystemMessage.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testSystemMessage2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.testXiaoZhiAssistant.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MongoCrudTest.testINSERT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoCrudTest.testSave.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testReadDocument.ReadDocument.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.testReadDocument.testFileSystem.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testReadDocument.testInMemoryEmbeddingStore.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testReadDocument.testInMemoryEmbeddingStore2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testReadDocument.testLoadDoc.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testReadDocument.testPdf.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.XiaozhiApp.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/ProgramFiles/java20250819/code/spring-ai-langchain4j&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mongo&quot;,
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.atguigu.java.ai.langchain4j.config" />
+      <recent name="com.atguigu.java.ai.langchain4j.assistant" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.LLMTest.testChatMemoryConfig">
+    <configuration name="LLMTest.testChatMemoryConfig" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="spring-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.java.ai.langchain4j.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.java.ai.langchain4j.test" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.java.ai.langchain4j.test.LLMTest" />
+      <option name="METHOD_NAME" value="testChatMemoryConfig" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LLMTest.testFunctionCalling" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="spring-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.java.ai.langchain4j.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.java.ai.langchain4j.test" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.java.ai.langchain4j.test.LLMTest" />
+      <option name="METHOD_NAME" value="testFunctionCalling" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LLMTest.testNoMemory" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="spring-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.java.ai.langchain4j.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.java.ai.langchain4j.test" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.java.ai.langchain4j.test.LLMTest" />
+      <option name="METHOD_NAME" value="testNoMemory" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LLMTest.testSepChatMemory" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="spring-ai-langchain4j" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.java.ai.langchain4j.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.java.ai.langchain4j.test" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.java.ai.langchain4j.test.LLMTest" />
+      <option name="METHOD_NAME" value="testSepChatMemory" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="XiaozhiApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="spring-ai-langchain4j" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.java.ai.langchain4j.XiaozhiApp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.java.ai.langchain4j.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.LLMTest.testChatMemoryConfig" />
+        <item itemvalue="JUnit.LLMTest.testSepChatMemory" />
+        <item itemvalue="JUnit.LLMTest.testFunctionCalling" />
+        <item itemvalue="JUnit.LLMTest.testNoMemory" />
+        <item itemvalue="Spring Boot.XiaozhiApp" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e3a32dbc-9c7b-40b1-9adb-90ef7c2b74e6" name="Changes" comment="" />
+      <created>1764579222271</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764579222271</updated>
+      <workItem from="1764579223318" duration="2856000" />
+      <workItem from="1764644645284" duration="1622000" />
+      <workItem from="1764647330233" duration="1558000" />
+      <workItem from="1764655222915" duration="716000" />
+      <workItem from="1764655950737" duration="1362000" />
+      <workItem from="1764665431511" duration="12604000" />
+      <workItem from="1764721207440" duration="7029000" />
+      <workItem from="1764751418622" duration="10223000" />
+      <workItem from="1764811477752" duration="10254000" />
+      <workItem from="1764894931989" duration="1496000" />
+      <workItem from="1764923419484" duration="12856000" />
+      <workItem from="1764981580758" duration="3502000" />
+      <workItem from="1765190540505" duration="718000" />
+      <workItem from="1765248366819" duration="44000" />
+      <workItem from="1765285814725" duration="317000" />
+      <workItem from="1765286155008" duration="193000" />
+      <workItem from="1765416503465" duration="3699000" />
+      <workItem from="1765433329459" duration="5724000" />
+      <workItem from="1765796225791" duration="21000" />
+      <workItem from="1766104130119" duration="3988000" />
+      <workItem from="1766148283020" duration="219000" />
+      <workItem from="1766385089628" duration="1745000" />
+      <workItem from="1766401117168" duration="3832000" />
+    </task>
+    <task id="LOCAL-00001" summary="硅谷小智的后端操作的提交，以及langchain4j的学习测试">
+      <option name="closed" value="true" />
+      <created>1766141562267</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1766141562267</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="硅谷小智的后端操作的提交，以及langchain4j的学习测试" />
+    <option name="LAST_COMMIT_MESSAGE" value="硅谷小智的后端操作的提交，以及langchain4j的学习测试" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/test/java/com/atguigu/java/ai/langchain4j/test/AppointmentServiceTest.java</url>
+          <line>44</line>
+          <properties class="com.atguigu.java.ai.langchain4j.test.AppointmentServiceTest" method="testRemoveById">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/com/atguigu/java/ai/langchain4j/XiaozhiApp.java</url>
+          <line>14</line>
+          <properties class="com.atguigu.java.ai.langchain4j.XiaozhiApp" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/atguigu/java/ai/langchain4j/test/testReadDocument.java</url>
+          <line>59</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/atguigu/java/ai/langchain4j/test/testReadDocument.java</url>
+          <line>73</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/atguigu/java/ai/langchain4j/test/LLMTest.java</url>
+          <line>104</line>
+          <option name="timeStamp" value="15" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/atguigu/java/ai/langchain4j/service/impl/AppointmentServiceImpl.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <pin-to-top-manager>
+      <pinned-members>
+        <PinnedItemInfo parentTag="dev.langchain4j.store.embedding.inmemory.InMemoryEmbeddingStore" memberName="entries" />
+      </pinned-members>
+    </pin-to-top-manager>
+  </component>
+</project>

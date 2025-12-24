@@ -1,0 +1,112 @@
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 84
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 500,
+  "content": "请告诉我如何去医院"
+}
+
+<> 2025-12-11T101135.200.txt
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 114
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 500,
+  "content": "吴彦祖，14272525566，2025-12-12，下午，王医生"
+}
+
+<> 2025-12-11T095432.200.txt
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 96
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 500,
+  "content": "你好，我骨折了，需要看医生"
+}
+
+<> 2025-12-11T095350.200.txt
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 75
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 500,
+  "content": "你好，你是谁"
+}
+
+<> 2025-12-11T094519.200.txt
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 55
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 0,
+  "content": ""
+}
+
+<> 2025-12-11T094451.500.json
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+Content-Type: application/json
+Content-Length: 55
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "messageId": {},
+  "memoryId": 0,
+  "content": ""
+}
+
+<> 2025-12-11T094419.500.json
+
+###
+
+POST http://localhost:8087/api/xiaozhi
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-12-11T094412.400.json
+
+###
+
